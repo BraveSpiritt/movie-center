@@ -1,0 +1,94 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px;
+  justify-content: center;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  gap: 20px;
+  width: 50px;
+  overflow: hidden;
+  transition: width 0.8s ease, opacity 0.8s ease;
+  position: relative;
+  z-index: 99;
+  position: absolute;
+  &:hover {
+    width: 150px;
+    opacity: 0.8;
+    gap: 20px;
+
+    :global(p) {
+      opacity: 1;
+      transition: opacity 0.4s ease;
+    }
+    img {
+      opacity: 1;
+      transition: opacity 0.4s ease;
+    }
+  }
+}
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer !important;
+    padding: 8px;
+    img {
+      aspect-ratio: 1 / 1;
+      flex-shrink: 0;
+    }
+    p {
+      white-space: nowrap;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    &:hover:not(:first-child) {
+      background-color: #3d4b71;
+      border-radius: 8px;
+      
+      font-weight: bold;
+    }
+  }
+}
+
+.bottomPart {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 100px;
+  padding-left: 20px;
+
+  p {
+    text-transform: uppercase;
+    color: #737a8f;
+    white-space: nowrap;
+    opacity: 0;
+    letter-spacing: 5px;
+    font-weight: bold;
+  }
+}
+.userContainer {
+  font-weight: 800;
+}
+.mainCharacter {
+  border-radius: 50%;
+  opacity: 0;
+}
+.iconSrc {
+  flex-shrink: 0;
+}
+.coverContainer {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.59);
+  margin-left: 180px;
+  transition: opacity 0.3s ease;
+  z-index: 999;
+}
